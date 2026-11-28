@@ -1,1 +1,25 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Drawing Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="tools">
+        <aside class="left tools">
+            <button id="pencil" class="active">Pencil</button>
+            <button id="eraser">Eraser</button>
+            <button id="stamp">Stamp</button>
+            <button id="undo">Undo</button>
+            <button id="clear">Clean</button>
+        </aside>
+        <main class="main">
+            <input type="color" id="color" value="black">
+            <input type="range" id="size" min="1" max="50" value="5">
+            <canvas id="canvas" width="1200" height="700"></canvas>
+        </main>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
